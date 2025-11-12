@@ -58,4 +58,16 @@ git commit -m "Initial commit: Agregar README básico" → guardar cambios con d
 git status                                            → revisa el estatus de los archivos si hay que hacer algun commit
 git log --oneline                                     → muestra los commit con sus codigos y su historial 
 
-R
+# EXPLICACION FINAL
+
+Nosotros guardamos el archivo con ctrl+S y queda guardado el documento como si en la carpeta local.
+Luego para que quede registrado oficialmente como un punto en el tiempo (ejemplo partida guardada de un videojuego) hay que usar los comandos de git. 
+
+Por eso los pasos son:
+
+git status → Git te dice qué archivos cambiaron desde el último “commit” (foto).
+
+git add README.md → Le dices a Git: “quiero incluir este cambio en la próxima foto”.
+
+git commit -m "mensaje" → Git saca la foto de todos los archivos que agregaste con add.
+Ese commit queda guardado en la historia del proyecto, y puedes volver a él cuando quieras quedando guardados en la carpeta oculta .git/ dentro de la carpeta elegida para ser de repositorio
